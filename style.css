@@ -1,0 +1,87 @@
+.monBoutonAddList{
+    position: absolute;
+    right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+    background-color: rgb(181, 211, 235);
+    border-color: aqua;
+    height: 3vh;
+    width: 13%;
+    border-radius: 7px;
+}
+
+.headerBlue {
+    position: relative;
+    background-color: rgb(154, 196, 206);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid;
+    border-color: aqua;
+}
+
+/* place les listes horizontalement */
+#boiteDesListes {
+    display: flex;
+    gap: 12px;
+    /* justify-content: space-between; */
+    align-items: flex-start;
+    overflow-x: auto;
+    /* scroll si beaucoup de listes */
+    border: 1px solid black;
+}
+
+/* largeur mini des colonnes (optionnel) */
+#boiteDesListes>section {
+    min-width: 250px;
+}
+
+
+.btn-add-task {
+    margin: 10px;
+    width: 80%;
+    background-color: rgb(154, 196, 206);
+    border: 1px solid aqua;
+    border-radius: 5px;
+}
+
+.list .tasks {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+    /* espace entre chaque carte */
+}
+
+/* styles.css */
+.list {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #000000;
+    /* bordure noire */
+    border-radius: 30px;
+    /* (optionnel) coins légèrement arrondis */
+    padding: 8px;
+    /* (optionnel) un peu d’air à l’intérieur */
+    margin: 10px;
+}
+
+.task{
+  border: 2px solid #000;
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contenuCarte {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;             /* espace vertical entre titre, date, etc. */
+  align-items: stretch; /* les champs s'étirent */
+  padding: 10px;
+}
